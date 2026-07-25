@@ -1,0 +1,366 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>MailFlow — Shopify Email Marketing Blog</title>
+  <link rel="stylesheet" href="style.css" />
+  <link href="https://fonts.googleapis.com/css2?family=Cabinet+Grotesk:wght@400;500;700;800;900&family=Inter:wght@400;500;600&display=swap" rel="stylesheet" />
+</head>
+<body>
+
+  <!-- NAVBAR -->
+  <nav class="navbar">
+    <div class="nav-inner">
+      <a href="#" class="logo">Mail<span>Flow</span></a>
+      <ul class="nav-links">
+        <li><a href="#strategies">Strategies</a></li>
+        <li><a href="#flows">Email Flows</a></li>
+        <li><a href="#tools">Tools</a></li>
+        <li><a href="#tips">Tips</a></li>
+        <li><a href="#newsletter" class="nav-cta">Free Templates</a></li>
+      </ul>
+      <button class="hamburger" id="hamburger">&#9776;</button>
+    </div>
+    <div class="mobile-menu" id="mobileMenu">
+      <a href="#strategies">Strategies</a>
+      <a href="#flows">Email Flows</a>
+      <a href="#tools">Tools</a>
+      <a href="#tips">Tips</a>
+      <a href="#newsletter">Free Templates</a>
+    </div>
+  </nav>
+
+  <!-- HERO -->
+  <section class="hero">
+    <div class="hero-bg-grid"></div>
+    <div class="hero-orb orb1"></div>
+    <div class="hero-orb orb2"></div>
+    <div class="hero-orb orb3"></div>
+    <div class="hero-content">
+      <div class="hero-pill">📧 Shopify Email Marketing</div>
+      <h1>Turn Your Email List<br />Into a <span class="grad-text">Revenue Machine</span></h1>
+      <p class="hero-sub">The complete guide to Shopify email marketing — flows, campaigns, segmentation, and strategies that generate 30–40% of store revenue on autopilot.</p>
+      <div class="hero-btns">
+        <a href="#strategies" class="btn-3d">Explore Strategies</a>
+        <a href="#flows" class="btn-ghost">View Email Flows →</a>
+      </div>
+      <div class="hero-stats-row">
+        <div class="hstat">
+          <div class="hstat-num">$42</div>
+          <div class="hstat-lbl">ROI per $1 spent</div>
+        </div>
+        <div class="hstat-sep"></div>
+        <div class="hstat">
+          <div class="hstat-num">40%</div>
+          <div class="hstat-lbl">of eComm revenue</div>
+        </div>
+        <div class="hstat-sep"></div>
+        <div class="hstat">
+          <div class="hstat-num">4.2B</div>
+          <div class="hstat-lbl">email users worldwide</div>
+        </div>
+      </div>
+    </div>
+    <div class="hero-3d-scene">
+      <!-- 3D Email Stack -->
+      <div class="email-stack">
+        <div class="email-card ec1">
+          <div class="ec-top">
+            <div class="ec-dot red"></div>
+            <div class="ec-dot yellow"></div>
+            <div class="ec-dot green"></div>
+          </div>
+          <div class="ec-subject">🛒 You left something behind...</div>
+          <div class="ec-line l1"></div>
+          <div class="ec-line l2"></div>
+          <div class="ec-btn-fake">Recover My Cart</div>
+          <div class="ec-stat">Open Rate: <strong>47%</strong></div>
+        </div>
+        <div class="email-card ec2">
+          <div class="ec-top">
+            <div class="ec-dot red"></div>
+            <div class="ec-dot yellow"></div>
+            <div class="ec-dot green"></div>
+          </div>
+          <div class="ec-subject">🎉 Welcome to the family!</div>
+          <div class="ec-line l1"></div>
+          <div class="ec-line l2"></div>
+          <div class="ec-btn-fake">Shop Now</div>
+          <div class="ec-stat">Open Rate: <strong>52%</strong></div>
+        </div>
+        <div class="email-card ec3">
+          <div class="ec-top">
+            <div class="ec-dot red"></div>
+            <div class="ec-dot yellow"></div>
+            <div class="ec-dot green"></div>
+          </div>
+          <div class="ec-subject">⚡ Flash Sale — 24hrs only</div>
+          <div class="ec-line l1"></div>
+          <div class="ec-line l2"></div>
+          <div class="ec-btn-fake">Claim Discount</div>
+          <div class="ec-stat">Revenue: <strong>$8,400</strong></div>
+        </div>
+      </div>
+      <!-- Floating badges -->
+      <div class="float-badge fb1">📈 +320% Revenue</div>
+      <div class="float-badge fb2">⚡ Automated</div>
+      <div class="float-badge fb3">🎯 Segmented</div>
+    </div>
+  </section>
+
+  <!-- STATS BAR -->
+  <div class="stats-bar">
+    <div class="stats-inner">
+      <div class="si"><span class="sn">$42 ROI</span><span class="sl">Per $1 Invested</span></div>
+      <div class="sdiv"></div>
+      <div class="si"><span class="sn">Klaviyo</span><span class="sl">#1 Shopify Email Tool</span></div>
+      <div class="sdiv"></div>
+      <div class="si"><span class="sn">3–5x</span><span class="sl">Higher CTR vs Social</span></div>
+      <div class="sdiv"></div>
+      <div class="si"><span class="sn">70%</span><span class="sl">Cart Abandonment Rate</span></div>
+    </div>
+  </div>
+
+  <!-- EMAIL FLOWS -->
+  <section class="flows-sec" id="flows">
+    <div class="container">
+      <div class="eyebrow">Automated Flows</div>
+      <h2>The 6 Essential Shopify Email Flows</h2>
+      <p class="sec-sub">Set these up once — they run forever and generate revenue while you sleep.</p>
+      <div class="flows-grid" id="flowsGrid"></div>
+    </div>
+  </section>
+
+  <!-- STRATEGIES FILTER -->
+  <section class="filter-sec" id="strategies">
+    <div class="container">
+      <div class="eyebrow">Browse by Type</div>
+      <div class="pill-row" id="pillRow">
+        <button class="pill active" data-cat="all">All Strategies</button>
+        <button class="pill" data-cat="flows">Automated Flows</button>
+        <button class="pill" data-cat="campaigns">Campaigns</button>
+        <button class="pill" data-cat="segmentation">Segmentation</button>
+        <button class="pill" data-cat="copywriting">Copywriting</button>
+        <button class="pill" data-cat="design">Email Design</button>
+      </div>
+    </div>
+  </section>
+
+  <!-- STRATEGIES GRID -->
+  <section class="strategies-sec">
+    <div class="container">
+      <div class="grid-top">
+        <h2>📧 Email Marketing Strategies</h2>
+        <div class="sort-wrap">
+          <label for="sortEl">Sort:</label>
+          <select id="sortEl">
+            <option value="impact">Highest Impact</option>
+            <option value="difficulty">Easiest First</option>
+            <option value="newest">Newest</option>
+          </select>
+        </div>
+      </div>
+      <div class="strat-grid" id="stratGrid"></div>
+    </div>
+  </section>
+
+  <!-- TOOLS SECTION -->
+  <section class="tools-sec" id="tools">
+    <div class="container">
+      <div class="eyebrow">Best Tools</div>
+      <h2>Top Shopify Email Marketing Tools</h2>
+      <div class="tools-grid">
+
+        <div class="tool-3d-card">
+          <div class="t3d-inner">
+            <div class="t3d-front">
+              <div class="t3d-icon">📨</div>
+              <h3>Klaviyo</h3>
+              <div class="t3d-rating">★★★★★</div>
+              <div class="t3d-price">Free – $45/mo</div>
+              <p>The undisputed #1 for Shopify. Deep integration, advanced segmentation, predictive analytics, and pre-built flows that work out of the box.</p>
+            </div>
+          </div>
+          <div class="t3d-tags">
+            <span class="ttag">Best Overall</span>
+            <span class="ttag g">Shopify Native</span>
+            <span class="ttag p">Predictive AI</span>
+          </div>
+        </div>
+
+        <div class="tool-3d-card">
+          <div class="t3d-inner">
+            <div class="t3d-front">
+              <div class="t3d-icon">💌</div>
+              <h3>Omnisend</h3>
+              <div class="t3d-rating">★★★★★</div>
+              <div class="t3d-price">Free – $59/mo</div>
+              <p>Email + SMS combined in one platform. Excellent automation builder, beautiful templates, and strong deliverability for eCommerce brands.</p>
+            </div>
+          </div>
+          <div class="t3d-tags">
+            <span class="ttag">Email + SMS</span>
+            <span class="ttag g">Great Templates</span>
+            <span class="ttag p">Strong Delivery</span>
+          </div>
+        </div>
+
+        <div class="tool-3d-card">
+          <div class="t3d-inner">
+            <div class="t3d-front">
+              <div class="t3d-icon">📬</div>
+              <h3>Drip</h3>
+              <div class="t3d-rating">★★★★☆</div>
+              <div class="t3d-price">$39/mo+</div>
+              <p>Built for eCommerce from the ground up. Visual workflow builder, revenue attribution, and deep Shopify data sync for precise segmentation.</p>
+            </div>
+          </div>
+          <div class="t3d-tags">
+            <span class="ttag">Visual Builder</span>
+            <span class="ttag g">Revenue Tracking</span>
+            <span class="ttag p">Deep Data Sync</span>
+          </div>
+        </div>
+
+        <div class="tool-3d-card">
+          <div class="t3d-inner">
+            <div class="t3d-front">
+              <div class="t3d-icon">🎯</div>
+              <h3>Mailchimp</h3>
+              <div class="t3d-rating">★★★★☆</div>
+              <div class="t3d-price">Free – $20/mo</div>
+              <p>Best for beginners. Generous free plan, easy drag-and-drop builder, and basic Shopify integration. Great starting point before graduating to Klaviyo.</p>
+            </div>
+          </div>
+          <div class="t3d-tags">
+            <span class="ttag">Beginner Friendly</span>
+            <span class="ttag g">Free Plan</span>
+            <span class="ttag p">Drag & Drop</span>
+          </div>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- TIPS SECTION -->
+  <section class="tips-sec" id="tips">
+    <div class="container">
+      <div class="eyebrow">Expert Advice</div>
+      <h2>Shopify Email Marketing Tips That Actually Work</h2>
+      <div class="tips-3d-grid">
+        <div class="tip-3d">
+          <div class="tip-num">01</div>
+          <div class="tip-icon-wrap">🎯</div>
+          <h3>Segment Before You Send</h3>
+          <p>Stop blasting your entire list. Segment by purchase history, location, engagement level, and LTV. Segmented campaigns get 760% more revenue than broadcasts.</p>
+          <div class="tip-result">+760% Revenue</div>
+        </div>
+        <div class="tip-3d">
+          <div class="tip-num">02</div>
+          <div class="tip-icon-wrap">⏰</div>
+          <h3>Send at the Right Time</h3>
+          <p>Tuesday–Thursday, 10am or 2pm in your subscriber's timezone. Use send-time optimization in Klaviyo to let AI pick the perfect moment for each subscriber.</p>
+          <div class="tip-result">+23% Open Rate</div>
+        </div>
+        <div class="tip-3d">
+          <div class="tip-num">03</div>
+          <div class="tip-icon-wrap">📱</div>
+          <h3>Mobile-First Design Always</h3>
+          <p>60% of emails are opened on mobile. Single column, large fonts (16px+), big buttons (44px+ height), and hero images that work at 375px width.</p>
+          <div class="tip-result">60% Mobile Opens</div>
+        </div>
+        <div class="tip-3d">
+          <div class="tip-num">04</div>
+          <div class="tip-icon-wrap">🧪</div>
+          <h3>A/B Test Subject Lines</h3>
+          <p>Your subject line determines 80% of your open rate. Test emoji vs no emoji, question vs statement, personalization tokens, and length (30–50 chars wins).</p>
+          <div class="tip-result">+35% Open Rate</div>
+        </div>
+        <div class="tip-3d">
+          <div class="tip-num">05</div>
+          <div class="tip-icon-wrap">🧹</div>
+          <h3>Clean Your List Monthly</h3>
+          <p>Remove subscribers who haven't opened in 90 days. A smaller engaged list always outperforms a large unengaged one — and protects your sender reputation.</p>
+          <div class="tip-result">+45% Deliverability</div>
+        </div>
+        <div class="tip-3d">
+          <div class="tip-num">06</div>
+          <div class="tip-icon-wrap">💰</div>
+          <h3>Add a Post-Purchase Flow</h3>
+          <p>Most brands ignore customers after the sale. Set up a post-purchase flow: thank you → product tips → review request → cross-sell. It's your highest ROI flow.</p>
+          <div class="tip-result">+28% Repeat Buyers</div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- NEWSLETTER -->
+  <section class="newsletter" id="newsletter">
+    <div class="nl-orb nl-orb1"></div>
+    <div class="nl-orb nl-orb2"></div>
+    <div class="container nl-wrap">
+      <div class="nl-left">
+        <div class="nl-badge">🎁 Free Download</div>
+        <h2>Get 15 Proven<br /><span class="grad-text">Email Templates</span><br />for Shopify</h2>
+        <p>Used by 8,000+ Shopify store owners. Ready-to-import Klaviyo templates for every key flow.</p>
+        <ul class="nl-list">
+          <li>🛒 Abandoned Cart (3-email sequence)</li>
+          <li>👋 Welcome Series (5-email sequence)</li>
+          <li>⭐ Post-Purchase + Review Request</li>
+          <li>🔥 Flash Sale Campaign</li>
+          <li>💤 Win-Back Flow for Lapsed Buyers</li>
+        </ul>
+      </div>
+      <div class="nl-right">
+        <div class="nl-3d-card">
+          <div class="nl-card-inner">
+            <h3>Send Me the Templates</h3>
+            <p class="nl-sub">Free for all subscribers. Klaviyo-ready.</p>
+            <div class="nl-field">
+              <label>First Name</label>
+              <input type="text" id="nlName" placeholder="Your first name" />
+            </div>
+            <div class="nl-field">
+              <label>Email Address</label>
+              <input type="email" id="nlEmail" placeholder="your@email.com" />
+            </div>
+            <div class="nl-field">
+              <label>Your Shopify Niche</label>
+              <select id="nlNiche">
+                <option value="">Select your niche...</option>
+                <option>Fashion & Apparel</option>
+                <option>Beauty & Skincare</option>
+                <option>Home & Kitchen</option>
+                <option>Health & Fitness</option>
+                <option>Pet Products</option>
+                <option>Electronics & Gadgets</option>
+                <option>Other</option>
+              </select>
+            </div>
+            <button class="btn-3d full" id="nlBtn">Get Free Email Templates →</button>
+            <p class="nl-fine">No spam. Unsubscribe anytime. Instant delivery.</p>
+            <div class="nl-success" id="nlSuccess">🎉 Templates sent! Check your inbox now.</div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- FOOTER -->
+  <footer class="footer">
+    <div class="container foot-inner">
+      <a href="#" class="logo">Mail<span>Flow</span></a>
+      <p>© 2025 MailFlow. The ultimate Shopify email marketing blog.</p>
+      <div class="foot-links">
+        <a href="#">Privacy</a>
+        <a href="#">Terms</a>
+        <a href="#">Contact</a>
+      </div>
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
